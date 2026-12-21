@@ -2,7 +2,7 @@
 
 高分子物理学および高分子シミュレーションの主流な理論・計算手法を、**「どんな時に使えて、どこまで分かるのか」「どういう原理で動いているのか」**が俯瞰できるように体系化したリファレンス＆最小実装集です。
 
-> **現在のステータス**：全6章・25事例すべてについて、6部構成の理論解説・最小シミュレーション実装・定量物理チェック・実行結果（標準出力とグラフ画像）の埋め込みまで完了・検証済みです。Jupyter Lab や VS Code で開けば、再実行しなくてもすぐにすべてのグラフと検証ログを閲覧できます。
+> **現在のステータス**：全7章・29事例すべてについて、6部構成の理論解説・最小シミュレーション実装・定量物理チェック・実行結果（標準出力とグラフ画像）の埋め込みまで完了・検証済みです。GitHub や Google Colab（各リンク横のバッジ）から開けば、再実行しなくてもすぐにすべてのグラフと検証ログを閲覧できます。
 
 ---
 
@@ -17,14 +17,18 @@ flowchart TB
     CORE["【第1部：普遍性の幹】<br/>長くて曲がりやすいひもの物理<br/>理想鎖・排除体積・ブロブ・遮蔽・Rouse/Zimm・レプテーション"]
     MICRO["【第2部：ミクロ方向へ潜る (Zooming In)】<br/>普遍性が破れる領域と化学的個性<br/>持続長(WLC)・全原子MD・粗視化(IBI)・Tg・結晶化・電解質・MLIP"]
     MACRO["【第3部：マクロ現象へ広がる (Zooming Out)】<br/>鎖の集合体が生む構造・流動・力学<br/>相分離・SCFT・DPD・ブラシ・粘弾性・ゲル化・ゴム弾性・破壊"]
+    MATH["【補論・第7章：数理統計力学の深化】<br/>普遍性の裏付けと高分子が生んだ理論物理<br/>繰り込み群(RG)・ループエントロピー・レプリカ理論・カスケード分岐過程"]
 
     CORE -->|"化学種・局所構造を取り戻す"| MICRO
     CORE -->|"多数鎖・界面・流動・架橋へ展開"| MACRO
+    MATH -.->|"普遍性・相転移・網目統計の数理基盤"| CORE
+    MATH -.->|"DNA融解・加硫ゴム・物理ゲルへ直結"| MACRO
 ```
 
 - **第1部（普遍性の幹）**：化学式の違いを忘れたスケールで成立するスケーリング則・ブロブ描像・絡み合いの本質を掴みます。
 - **第2部（ミクロ方向へ）**：普遍指数だけでは決まらない「具体的な材料の $T_g$、硬さ、相溶性 $\chi$、結晶構造、静電効果」を扱うためにミクロ詳細へ潜ります。
 - **第3部（マクロ現象へ）**：長い鎖が多数集まり、混ざり、流れ、架橋されることで立ち現れる相分離・自己組織化・粘弾性・ゴム・ゲル・破壊を辿ります。
+- **補論・第7章（数理統計力学の深化）**：普遍性の数学的根拠である繰り込み群（RG）と、高分子統計力学を特徴づける「ループ・レプリカ・カスケード」の3大理論を独立して深掘りします。
 
 ---
 
@@ -49,6 +53,7 @@ flowchart TB
 | **セグメント・単鎖〜溶融体** | $1\text{–}100\,\text{nm}$ | $10^{-9}\text{–}10^{-2}\,\text{s}$ | クーンセグメント、ビーズ | 理想鎖/SAW、MC、粗視化MD (KG/IBI)、Rouse/Zimm、管モデル | `01`–`08`, `10`, `13` |
 | **メソスケール（ドメイン）** | $10\,\text{nm}\text{–}10\,\mu\text{m}$ | $10^{-6}\text{–}10^{1}\,\text{s}$ | 粗視化粒子、濃度場 | Flory-Huggins、SCFT、DPD、Phase-Field (Cahn-Hilliard)、ブラシ理論 | `15`–`19` |
 | **マクロ（連続体・ネットワーク）** | $1\,\mu\text{m}\text{–}1\,\text{m}$ | $10^{-3}\text{–}10^{6}\,\text{s}$ | 応力テンソル、ひずみ場、架橋網目 | 粘弾性構成則、超弾性体、パーコレーション、Flory-Rehner、破壊モデル | `20`–`25` |
+| **数理統計力学（スケール横断）** | 単鎖〜臨界点・網目全体 | 平衡統計・臨界現象 | 粗視化流れ、ループ重み、レプリカ場、分岐確率母関数 | 繰り込み群（RG）、Poland-Scheraga、Deam-Edwards、カスケード理論 | `26`–`29` |
 
 ---
 
@@ -67,6 +72,7 @@ flowchart TB
 | 結晶化速度やラメラ厚みの決まり方を知りたい | Hoffman-Lauritzen理論、Avrami式 | `12` |
 | 電荷を持つ高分子や分岐・環状鎖の特殊性を知りたい | 高分子電解質（Debye遮蔽/Manning凝縮）、トポロジー | `13` |
 | 架橋によるゲル化点・ゴムの硬さ・ゲルの膨潤・破壊を知りたい | パーコレーション、ゴム弾性、Flory-Rehner、バネネットワーク破壊 | `22`, `23`, `24`, `25` |
+| なぜ化学構造を忘れて普遍指数が出るのか、DNA融解・不規則網目・物理ゲルの数理を知りたい | 繰り込み群（RG）、ループエントロピー、レプリカ理論、カスケード分岐過程 | `26`, `27`, `28`, `29` |
 
 ---
 
@@ -74,7 +80,7 @@ flowchart TB
 
 | 手法カテゴリ | 計算対象 | 得意なこと | 苦手なこと・制約 | 該当事例 |
 | :--- | :--- | :--- | :--- | :--- |
-| **解析理論・スケーリング** | 自由エネルギー、スケーリング指数 | 物理の本質・パラメータ依存性の見通し | 複雑な幾何形状・定量的係数 | `01`, `03`, `04`, `08`, `15`, `19`, `23`, `24` |
+| **解析理論・スケーリング・数理統計** | 自由エネルギー、スケーリング指数、母関数・レプリカ場 | 物理の本質・普遍性・相転移次数の厳密な見通し | 複雑な幾何形状・定量的係数 | `01`, `03`, `04`, `08`, `15`, `19`, `23`, `24`, `26`–`29` |
 | **モンテカルロ法（MC）** | 配位空間の確率サンプリング | 平衡統計量、長鎖の迅速な緩和（Pivot法など）、パーコレーション | 実時間ダイナミクスの直接追跡 | `02`, `03`, `22` |
 | **全原子・粗視化MD** | ニュートン／ランジュバン運動方程式 | 構造・ダイナミクス・$T_g$・絡み合いの直接再現 | 長時間スケール（ミリ秒以上）の到達 | `05`, `06`, `09`, `10`, `11`, `14` |
 | **散逸粒子動力学（DPD）** | ソフト相互作用の粗視化粒子 | 流体力学を保ったままメソスケールの自己組織化 | 原子レベルの局所パッキング・絡み合い | `18` |
@@ -83,7 +89,7 @@ flowchart TB
 
 ---
 
-## 全6章・25事例 目次
+## 全7章・29事例 目次
 
 ### 第1部：普遍性の幹 —「長くて曲がりやすいひも」の物理
 
@@ -131,6 +137,16 @@ flowchart TB
 23. [23_rubber_elasticity_and_hyperelasticity.ipynb](./06_networks_gels_and_fracture/23_rubber_elasticity_and_hyperelasticity.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/06_networks_gels_and_fracture/23_rubber_elasticity_and_hyperelasticity.ipynb) — **ゴム弾性と超弾性構成則**（アフィン／ファントムモデル、Neo-Hookean / Mooney-Rivlin / Arruda-Boyce の一軸・二軸伸長比較）
 24. [24_gel_swelling_flory_rehner.ipynb](./06_networks_gels_and_fracture/24_gel_swelling_flory_rehner.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/06_networks_gels_and_fracture/24_gel_swelling_flory_rehner.ipynb) — **ゲルの膨潤平衡と体積相転移**（Flory-Rehner理論：混合浸透圧と網目弾性の釣り合い、不連続体積相転移）
 25. [25_network_deformation_and_fracture.ipynb](./06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb) — **ネットワークの変形と破壊**（不均一バネネットワークの応力集中・ボンド破断シミュレーションと Lake-Thomas 理論）
+
+---
+
+### 補論：数理統計力学の深化 — 普遍性の根拠と高分子が生んだ理論物理
+
+#### 第7章：繰り込み群とループ・レプリカ・カスケード (`07_mathematical_statistical_physics/`)
+26. [26_renormalization_group_and_universality.ipynb](./07_mathematical_statistical_physics/26_renormalization_group_and_universality.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/07_mathematical_statistical_physics/26_renormalization_group_and_universality.ipynb) — **繰り込み群と普遍性の起源**（de Gennes の $O(n \to 0)$ 対応、2D格子実空間RG、$\epsilon = 4-d$ 展開と上部臨界次元 $d_c = 4$）
+27. [27_loop_entropy_and_helix_coil.ipynb](./07_mathematical_statistical_physics/27_loop_entropy_and_helix_coil.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/07_mathematical_statistical_physics/27_loop_entropy_and_helix_coil.ipynb) — **ループエントロピーと相転移**（ループ閉鎖確率 $l^{-c}$、ポリ対数／アッペル関数の特異点、Zimm-Bragg vs Poland-Scheraga の DNA 融解）
+28. [28_replica_theory_and_quenched_networks.ipynb](./07_mathematical_statistical_physics/28_replica_theory_and_quenched_networks.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/07_mathematical_statistical_physics/28_replica_theory_and_quenched_networks.ipynb) — **レプリカ理論と凍結不規則系**（annealed vs quenched 平均、Deam-Edwards ゴム弾性、ランダム局在と Edwards-Anderson 秩序変数）
+29. [29_cascade_theory_and_physical_gels.ipynb](./07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb) — **カスケード分岐過程と物理ゲル**（Gordon 理論・確率母関数、弾性有効網目鎖 $\nu_{\text{eff}} \sim (p-p_c)^3$、Tanaka-Stockmayer 熱可逆物理ゲル相図）
 
 ---
 
