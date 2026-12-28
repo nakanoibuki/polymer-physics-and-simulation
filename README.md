@@ -5,6 +5,7 @@
 > **現在のステータス**：全7章・29事例すべてについて、6部構成の理論解説・最小シミュレーション実装・定量物理チェック・実行結果（標準出力とグラフ画像）の埋め込みまで完了・検証済みです。さらに **17 枚の模式図・概念図** と **3 本の物理シミュレーションアニメーション GIF**（`images/` 配下）、および全章横断の **[総まとめチートシート（CHEATSHEET.md）](./CHEATSHEET.md)** を完備しています。GitHub や Google Colab（各リンク横のバッジ）から開けば、再実行しなくてもすぐにすべての図表・アニメーション・検証ログを閲覧できます。
 
 - **クイックリファレンス**：全7章の主要数式・スケーリング指数・無次元数・手法選定表を1ページにまとめた **[CHEATSHEET.md](./CHEATSHEET.md)** もあわせてご活用ください。
+- **手書き理論ワークシート（試作版）**：紙やタブレットに手で式変形を書いて頭に入れるための第1章ワークシート **[01_universal_single_chain.pdf](./worksheets/01_universal_single_chain.pdf)**（[解答・導出解説 MD](./worksheets/answers/01_universal_single_chain_ans.md)）を用意しています。
 
 ---
 
@@ -100,7 +101,8 @@ flowchart TB
 #### 第1章：単一鎖の普遍性とスケーリング (`01_universal_single_chain/`)
 1. [01_ideal_chain_and_entropic_elasticity.ipynb](./01_universal_single_chain/01_ideal_chain_and_entropic_elasticity.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/01_universal_single_chain/01_ideal_chain_and_entropic_elasticity.ipynb) `[図解]` — **理想鎖とエントロピー弾性**（FJC / ガウス鎖、$R \sim N^{1/2}$、エントロピーバネの起源）
 2. [02_excluded_volume_and_saw_mc.ipynb](./01_universal_single_chain/02_excluded_volume_and_saw_mc.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/01_universal_single_chain/02_excluded_volume_and_saw_mc.ipynb) — **排除体積鎖と自己相似性**（Flory理論 & Pivot法モンテカルロ、$R \sim N^{0.588}$）
-3. [03_blob_concept_and_coil_globule.ipynb](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) `[図解]` — **ブロブ概念と溶媒の質**（良溶媒・$\Theta$点・貧溶媒、コイル-グロビュール転移、張力ブロブ）
+3. [03_blob_concept_and_coil_globule.ipynb](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) `[図解]` — **ブロブ概念と溶媒の質**（良溶媒・$\Theta$点・貧溶媒、二定数パラメータ $z$、熱ブロブ・張力ブロブ、コイル-グロビュール転移）
+   - ✍️ **第1章 理論ワークシート**：[PDF](./worksheets/01_universal_single_chain.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/01_universal_single_chain_ans.md)
 
 #### 第2章：多鎖の重なり・遮蔽・絡み合い (`02_universal_many_chains_and_dynamics/`)
 4. [04_solution_crossover_and_flory_screening.ipynb](./02_universal_many_chains_and_dynamics/04_solution_crossover_and_flory_screening.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/02_universal_many_chains_and_dynamics/04_solution_crossover_and_flory_screening.ipynb) `[図解]` — **溶液のクロスオーバーとFloryの遮蔽定理**（重なり濃度 $c^*$、相関ブロブ $\xi$、メルト鎖の理想鎖化、太田–大野 1982 式）

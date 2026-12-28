@@ -11,7 +11,7 @@
 | 領域・現象 | 物理量 | スケーリング則（3次元） | 備考・物理的意味 | 該当ノート |
 | :--- | :--- | :--- | :--- | :---: |
 | **理想鎖（ガウス鎖 / メルト）** | 鎖サイズ $R, R_g$ | $R = b N^{1/2},\quad R_g^2 = R^2 / 6$ | エントロピーバネ定数 $k = 3 k_B T / (N b^2)$ | [01](./01_universal_single_chain/01_ideal_chain_and_entropic_elasticity.ipynb) |
-| **排除体積鎖（良溶媒 SAW）** | 鎖サイズ $R_F$ | $R_F \sim b N^{\nu}$ ($\nu \approx 0.5876$, Flory $3/5$) | フラクタル次元 $d_f = 1/\nu \approx 1.70$、上部臨界次元 $d_c = 4$ | [02](./01_universal_single_chain/02_excluded_volume_and_saw_mc.ipynb), [26](./07_mathematical_statistical_physics/26_renormalization_group_and_universality.ipynb) |
+| **排除体積鎖（良溶媒 SAW）** | 鎖サイズ $R_F$ / 熱ブロブ $\xi_T$ | $R_F \sim b N^{\nu}$ ($\nu \approx 0.5876$, Flory $3/5$)、$\xi_T \simeq b^4/|v|$ | 二定数理論 $N/g_T \simeq z^2$、上部臨界次元 $d_c = 4$ | [02](./01_universal_single_chain/02_excluded_volume_and_saw_mc.ipynb), [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb), [26](./07_mathematical_statistical_physics/26_renormalization_group_and_universality.ipynb) |
 | **貧溶媒（グロビュール）** | 鎖サイズ $R$ | $R \sim b N^{1/3}$ | 一定密度の球状凝縮（$T < \Theta$） | [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) |
 | **張力ブロブ（Pincus）** | 伸長距離 $R(f)$ | $R \sim f^1$（弱力）$\to f^{2/3}$（中力） | ブロブサイズ $\xi_f = k_B T / f$ | [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) |
 | **溶液の重なり濃度** | 重なり濃度 $\phi^*$ | $\phi^* \sim N^{1 - 3\nu} \approx N^{-0.764}$ | Flory 近似では $N^{-4/5}$ | [04](./02_universal_many_chains_and_dynamics/04_solution_crossover_and_flory_screening.ipynb) |
@@ -100,6 +100,7 @@
 
 | 記号 | 名称 | 定義・目安 | 物理的境界の意味 |
 | :--- | :--- | :--- | :--- |
+| $z$ | Fixman 排除体積パラメータ（二定数理論） | $(3/2\pi b^2)^{3/2} v N^{1/2} \simeq (v/b^3) N^{1/2}$ | $|z| \ll 1$ 理想鎖（$\Theta$領域）、$z \gg 1$ 良溶媒 SAW（熱ブロブ数 $N/g_T \simeq z^2$） |
 | $\chi N$ | 分離強度パラメータ | Flory-Huggins 相互作用 $\times$ 重合度 | ブレンド：$\chi N = 2$ で相分離、ジブロック：$\chi N \approx 10.5$ で ODT |
 | $c / c^*$ | 重なり比 | 濃度 / 単鎖内部濃度 | $c < c^*$ 希薄、$c > c^*$ 準希薄（ブロブ網目形成） |
 | $Z = N / N_e$ | 絡み合い数 | 重合度 / 絡み合い間重合度 | $Z \lesssim 1$ Rouse 領域、$Z \gg 1$ レプテーション・ゴム状平坦部 |
