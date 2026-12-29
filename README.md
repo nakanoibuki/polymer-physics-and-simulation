@@ -7,7 +7,7 @@
 - **クイックリファレンス**：全8章の主要数式・スケーリング指数・無次元数・手法選定表を1ページにまとめた **[CHEATSHEET.md](./CHEATSHEET.md)** もあわせてご活用ください。
 - **参考文献ガイド**：定番教科書・アイデア初出の原著論文・近年の最新研究を全8章・33事例に対応づけて整理した **[REFERENCES.md](./REFERENCES.md)** を用意しています。
 - **今後の研究潮流（2027〜2031）**：2024〜2026 年の主要ロードマップ・大総説をもとに今後 5 年の重要方向性をまとめた **[FUTURE_DIRECTIONS.md](./FUTURE_DIRECTIONS.md)** もあわせてご覧ください。
-- **手書き理論ワークシート（試作版）**：紙やタブレットに手で式変形を書いて頭に入れるための第1章ワークシート **[01_universal_single_chain.pdf](./worksheets/01_universal_single_chain.pdf)**（[解答・導出解説 MD](./worksheets/answers/01_universal_single_chain_ans.md)）を用意しています。
+- **手書き理論ワークシート（全8章完結）**：紙やタブレットに手で式変形を書いて頭に入れるための A4×2ページ演習 PDF と解答解説（全8章・計32導出）を **[worksheets/README.md](./worksheets/README.md)** にまとめています。
 
 ---
 
@@ -117,6 +117,7 @@ flowchart TB
 5. [05_kremer_grest_bead_spring_md.ipynb](./02_universal_many_chains_and_dynamics/05_kremer_grest_bead_spring_md.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/02_universal_many_chains_and_dynamics/05_kremer_grest_bead_spring_md.ipynb) — **普遍モデルの計算機実装：Kremer-Grestビーズスプリング鎖**（WCA + FENEポテンシャル、速度Verlet法とLangevin熱浴）
 6. [06_rouse_and_zimm_dynamics.ipynb](./02_universal_many_chains_and_dynamics/06_rouse_and_zimm_dynamics.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/02_universal_many_chains_and_dynamics/06_rouse_and_zimm_dynamics.ipynb) — **非絡み合い鎖のダイナミクス：RouseモデルとZimmモデル**（固有モード解析、流体力学相互作用とOseenテンソル）
 7. [07_entanglement_and_reptation_tube_model.ipynb](./02_universal_many_chains_and_dynamics/07_entanglement_and_reptation_tube_model.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/02_universal_many_chains_and_dynamics/07_entanglement_and_reptation_tube_model.ipynb) `[図解][GIF]` — **絡み合いとレプテーション（管モデル）**（Doi-Edwards理論、1次元管内拡散、$\tau_d \sim N^3 / N^{3.4}$ と4つのMSD領域）
+   - ✍️ **第2章 理論ワークシート**：[PDF](./worksheets/02_universal_many_chains_and_dynamics.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/02_universal_many_chains_and_dynamics_ans.md)
 
 ---
 
@@ -130,6 +131,7 @@ flowchart TB
 12. [12_polymer_crystallization.ipynb](./03_microscopic_details/12_polymer_crystallization.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/03_microscopic_details/12_polymer_crystallization.ipynb) `[図解]` — **高分子結晶化**（折りたたみ鎖ラメラ、Hoffman-Lauritzen理論、Avramiの結晶化速度論）
 13. [13_polyelectrolytes_and_topology.ipynb](./03_microscopic_details/13_polyelectrolytes_and_topology.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/03_microscopic_details/13_polyelectrolytes_and_topology.ipynb) — **高分子電解質と特殊トポロジー**（Debye遮蔽、Manning凝縮、環状・星型・分岐鎖のZimm-Stockmayer因子）
 14. [14_materials_informatics_and_mlip.ipynb](./03_microscopic_details/14_materials_informatics_and_mlip.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/03_microscopic_details/14_materials_informatics_and_mlip.ipynb) — **データ駆動・機械学習連携（MI / 機械学習ポテンシャル MLIP）**（記述子回帰と局所環境記述子によるポテンシャル学習の原理）
+   - ✍️ **第3章 理論ワークシート**：[PDF](./worksheets/03_microscopic_details.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/03_microscopic_details_ans.md)
 
 ---
 
@@ -141,16 +143,19 @@ flowchart TB
 17. [17_block_copolymer_scft.ipynb](./04_phase_separation_and_self_assembly/17_block_copolymer_scft.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/04_phase_separation_and_self_assembly/17_block_copolymer_scft.ipynb) `[図解]` — **ブロック共重合体と自己無撞着場理論（SCFT）**（修正拡散方程式と擬スペクトル法によるラメラ形成・ODT）
 18. [18_dissipative_particle_dynamics_dpd.ipynb](./04_phase_separation_and_self_assembly/18_dissipative_particle_dynamics_dpd.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/04_phase_separation_and_self_assembly/18_dissipative_particle_dynamics_dpd.ipynb) — **散逸粒子動力学（DPD）**（ソフト保存力＋運動量保存サーモスタットによる相分離・ミセル形成）
 19. [19_polymer_brushes_and_interfaces.ipynb](./04_phase_separation_and_self_assembly/19_polymer_brushes_and_interfaces.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/04_phase_separation_and_self_assembly/19_polymer_brushes_and_interfaces.ipynb) `[図解]` — **界面と高分子ブラシ**（Alexander-de Gennes / MWC理論、グラフト密度による伸長と立体反発力）
+   - ✍️ **第4章 理論ワークシート**：[PDF](./worksheets/04_phase_separation_and_self_assembly.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/04_phase_separation_and_self_assembly_ans.md)
 
 #### 第5章：マクロな流動と粘弾性 (`05_rheology_and_viscoelasticity/`)
 20. [20_linear_viscoelasticity.ipynb](./05_rheology_and_viscoelasticity/20_linear_viscoelasticity.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/05_rheology_and_viscoelasticity/20_linear_viscoelasticity.ipynb) `[図解]` — **線形粘弾性**（緩和弾性率 $G(t)$、貯蔵・損失弾性率 $G'(\omega), G''(\omega)$、時間-温度換算則 WLF）
 21. [21_nonlinear_rheology_constitutive_models.ipynb](./05_rheology_and_viscoelasticity/21_nonlinear_rheology_constitutive_models.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/05_rheology_and_viscoelasticity/21_nonlinear_rheology_constitutive_models.ipynb) — **非線形レオロジーと構成則**（Maxwell / Oldroyd-B / Giesekus・管モデルによるせん断減粘・法線応力差・伸長粘性）
+   - ✍️ **第5章 理論ワークシート**：[PDF](./worksheets/05_rheology_and_viscoelasticity.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/05_rheology_and_viscoelasticity_ans.md)
 
 #### 第6章：ネットワーク・ゲル・ゴム弾性・破壊 (`06_networks_gels_and_fracture/`)
 22. [22_gelation_and_percolation.ipynb](./06_networks_gels_and_fracture/22_gelation_and_percolation.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/06_networks_gels_and_fracture/22_gelation_and_percolation.ipynb) — **ゲル化とパーコレーション**（Flory-Stockmayer理論と2D格子パーコレーションによる臨界現象・ゾル-ゲル転移）
 23. [23_rubber_elasticity_and_hyperelasticity.ipynb](./06_networks_gels_and_fracture/23_rubber_elasticity_and_hyperelasticity.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/06_networks_gels_and_fracture/23_rubber_elasticity_and_hyperelasticity.ipynb) `[図解]` — **ゴム弾性と超弾性構成則**（アフィン／ファントムモデル、Neo-Hookean / Mooney-Rivlin / Arruda-Boyce の一軸・二軸伸長比較）
 24. [24_gel_swelling_flory_rehner.ipynb](./06_networks_gels_and_fracture/24_gel_swelling_flory_rehner.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/06_networks_gels_and_fracture/24_gel_swelling_flory_rehner.ipynb) — **ゲルの膨潤平衡と体積相転移**（Flory-Rehner理論：混合浸透圧と網目弾性の釣り合い、不連続体積相転移）
 25. [25_network_deformation_and_fracture.ipynb](./06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb) `[図解][GIF]` — **ネットワークの変形と破壊**（不均一バネネットワークの応力集中・ボンド破断シミュレーションと Lake-Thomas 理論）
+   - ✍️ **第6章 理論ワークシート**：[PDF](./worksheets/06_networks_gels_and_fracture.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/06_networks_gels_and_fracture_ans.md)
 
 ---
 
@@ -161,6 +166,7 @@ flowchart TB
 27. [27_loop_entropy_and_helix_coil.ipynb](./07_mathematical_statistical_physics/27_loop_entropy_and_helix_coil.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/07_mathematical_statistical_physics/27_loop_entropy_and_helix_coil.ipynb) `[図解]` — **ループエントロピーと相転移**（ループ閉鎖確率 $l^{-c}$、ポリ対数／アッペル関数の特異点、Zimm-Bragg vs Poland-Scheraga の DNA 融解）
 28. [28_replica_theory_and_quenched_networks.ipynb](./07_mathematical_statistical_physics/28_replica_theory_and_quenched_networks.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/07_mathematical_statistical_physics/28_replica_theory_and_quenched_networks.ipynb) `[図解]` — **レプリカ理論と凍結不規則系**（annealed vs quenched 平均、Deam-Edwards ゴム弾性、ランダム局在と Edwards-Anderson 秩序変数）
 29. [29_cascade_theory_and_physical_gels.ipynb](./07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb) `[図解]` — **カスケード分岐過程と物理ゲル**（Gordon 理論・確率母関数、弾性有効網目鎖 $\nu_{\text{eff}} \sim (p-p_c)^3$、Tanaka-Stockmayer 熱可逆物理ゲル相図）
+   - ✍️ **第7章 理論ワークシート**：[PDF](./worksheets/07_mathematical_statistical_physics.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/07_mathematical_statistical_physics_ans.md)
 
 ---
 
@@ -171,6 +177,7 @@ flowchart TB
 31. [31_transient_network_and_sticky_rouse.ipynb](./08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb) `[図解]` — **過渡網目理論（TNT）・Sticky Rouse・ヴィトリマー**（FENE-P＋Bell–Evans 力誘起解離による応力オーバーシュート・せん断減粘、Sticky Rouse 2 段階緩和、$T_g$ vs $T_v$）
 32. [32_mori_zwanzig_and_gle_coarse_graining.ipynb](./08_frontiers_nonequilibrium_and_dynamic_networks/32_mori_zwanzig_and_gle_coarse_graining.ipynb) `[図解]` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/08_frontiers_nonequilibrium_and_dynamic_networks/32_mori_zwanzig_and_gle_coarse_graining.ipynb) — **非マルコフ粗視化と一般化ランジュバン方程式（GLE）**（Mori-Zwanzig 射影・Volterra 逆抽出による記憶核 $K(t)$・第 2 種 FDT・粗視化時間加速の解消）
 33. [33_sequence_heteropolymers_and_ion_transport.ipynb](./08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb) `[図解]` — **配列制御ヘテロ高分子（SCD）と相関イオン輸送（SPE）**（電荷配列による折りたたみ・反高分子電解質効果、Onsager 輸送行列・Nernst-Einstein 破綻・負の輸率 $t_+ < 0$）
+   - ✍️ **第8章 理論ワークシート**：[PDF](./worksheets/08_frontiers_nonequilibrium_and_dynamic_networks.pdf) ／ [解答・導出解説（Markdown）](./worksheets/answers/08_frontiers_nonequilibrium_and_dynamic_networks_ans.md)
 
 ---
 
