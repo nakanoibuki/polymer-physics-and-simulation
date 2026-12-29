@@ -6,6 +6,7 @@
 
 - **クイックリファレンス**：全7章の主要数式・スケーリング指数・無次元数・手法選定表を1ページにまとめた **[CHEATSHEET.md](./CHEATSHEET.md)** もあわせてご活用ください。
 - **参考文献ガイド**：定番教科書・アイデア初出の原著論文・近年の最新研究を全7章・29事例に対応づけて整理した **[REFERENCES.md](./REFERENCES.md)** を用意しています。
+- **今後の研究潮流（2027〜2031）**：2024〜2026 年の主要ロードマップ・大総説をもとに今後 5 年の重要方向性をまとめた **[FUTURE_DIRECTIONS.md](./FUTURE_DIRECTIONS.md)** もあわせてご覧ください。
 - **手書き理論ワークシート（試作版）**：紙やタブレットに手で式変形を書いて頭に入れるための第1章ワークシート **[01_universal_single_chain.pdf](./worksheets/01_universal_single_chain.pdf)**（[解答・導出解説 MD](./worksheets/answers/01_universal_single_chain_ans.md)）を用意しています。
 
 ---

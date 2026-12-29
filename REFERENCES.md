@@ -290,6 +290,29 @@
 
 ---
 
+## 今後の展望：2024〜2026 年の主要ロードマップ・総説（今後 5 年の重要文献）
+
+今後 5 年（2027〜2031 年）の研究潮流の詳細は **[FUTURE_DIRECTIONS.md](./FUTURE_DIRECTIONS.md)** にまとめています。以下はその中でも特に指針となる主要ロードマップ・大総説です：
+
+- **汎用 MLIP・基盤モデル**：
+  - **T. W. Ko, R. Liu, ..., R. Drautz, and S. P. Ong**, *"Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials"*, *Chem. Rev.* (2026). DOI: `10.1021/acs.chemrev.6c00401`
+  - **R. Jacobs, D. Morgan, S. Attarian, et al.**, *"A practical guide to machine learning interatomic potentials – Status and future"*, *Curr. Opin. Solid State Mater. Sci.* **35**, 101214 (2025). DOI: `10.1016/j.cossms.2025.101214`
+  - **I. Batatia et al.**, *"A foundation model for atomistic materials chemistry"*, *J. Chem. Phys.* (2025). DOI: `10.1063/5.0297006`（MACE-MP-0）
+- **アクティブ高分子・生体凝縮体**：
+  - **D. Aierken, ..., A. Y. Grosberg, F. Jülicher, K. Kremer, ..., and D. Zwicker**, *"Roadmap for Condensates in Cell Biology"*, *PRX Life* **4**(3), 032501 (2026).
+  - **T. Sakaue and E. Carlon**, *"Physics of active polymers: Scaling analysis via a compounding formula"*, *Phys. Rev. E* **114**(1), 015424 (2026).
+- **動的共有結合網目（CANs / ヴィトリマー）**：
+  - **M. Sun, W. R. Dichtel et al.**, *"Covalent Adaptable Networks: Reprocessable Cross-Linked Polymers"*, *Chem. Rev.* **126**(3), 1829–1948 (2026).
+  - **A. V. Karatrantos, O. Couture, C. Hesse, and D. F. Schmidt**, *"Molecular Simulation of Covalent Adaptable Networks and Vitrimers: A Review"*, *Polymers* **16**(10), 1373 (2024). DOI: `10.3390/polym16101373`
+- **非自明トポロジー（環状高分子レオロジー）**：
+  - **C. M. Schroeder, R. Everaers, K. Kremer, ..., M. Rubinstein, K. S. Schweizer, and D. Vlassopoulos**, *"Ring polymer physics and rheology: Challenges and opportunities"*, *J. Rheol.* **70**(1), 183–216 (2026). DOI: `10.1122/8.0001099`
+- **定量メカノケミストリー・網目破壊**：
+  - **G. E. Sanoja and C. Creton**, *"Quantitative Mechanochemistry: A Chemical Tool to Bridge Polymer Physics and Mechanics of Soft Polymer Networks"*, *Annu. Rev. Chem. Biomol. Eng.* **16**(1), 321–347 (2025). DOI: `10.1146/annurev-chembioeng-092220-113154`
+- **イオン輸送・高分子電解質**：
+  - **Y. Shao, H. Gudla, J. Mindemark, D. Brandell, and C. Zhang**, *"Ion Transport in Polymer Electrolytes: Building New Bridges between Experiment and Molecular Simulation"*, *Acc. Chem. Res.* **57**(8), 1123–1134 (2024). DOI: `10.1021/acs.accounts.3c00791`
+
+---
+
 ## 最新動向を追うための主要学術誌
 
 - **高分子物理・合成・物性の中核**：*Macromolecules* (ACS)、*ACS Macro Letters*、*Polymer*、*Progress in Polymer Science*（大総説）
