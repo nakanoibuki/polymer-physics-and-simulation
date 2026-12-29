@@ -12,7 +12,7 @@
 | :--- | :--- | :--- | :--- | :---: |
 | **理想鎖（ガウス鎖 / メルト）** | 鎖サイズ $R, R_g$ | $R = b N^{1/2},\quad R_g^2 = R^2 / 6$ | エントロピーバネ定数 $k = 3 k_B T / (N b^2)$ | [01](./01_universal_single_chain/01_ideal_chain_and_entropic_elasticity.ipynb) |
 | **排除体積鎖（良溶媒 SAW）** | 鎖サイズ $R_F$ / 熱ブロブ $\xi_T$ | $R_F \sim b N^{\nu}$ ($\nu \approx 0.5876$, Flory $3/5$)、$\xi_T \simeq b^4/|v|$ | 二定数理論 $N/g_T \simeq z^2$、上部臨界次元 $d_c = 4$ | [02](./01_universal_single_chain/02_excluded_volume_and_saw_mc.ipynb), [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb), [26](./07_mathematical_statistical_physics/26_renormalization_group_and_universality.ipynb) |
-| **貧溶媒（グロビュール）** | 鎖サイズ $R$ | $R \sim b N^{1/3}$ | 一定密度の球状凝縮（$T < \Theta$） | [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) |
+| **貧溶媒（グロビュール）** | 鎖サイズ $R$ | $R \sim b N^{1/3}$ | 一定密度の球状凝縮（$v < 0$） | [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) |
 | **張力ブロブ（Pincus）** | 伸長距離 $R(f)$ | $R \sim f^1$（弱力）$\to f^{2/3}$（中力） | ブロブサイズ $\xi_f = k_B T / f$ | [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb) |
 | **溶液の重なり濃度** | 重なり濃度 $\phi^*$ | $\phi^* \sim N^{1 - 3\nu} \approx N^{-0.764}$ | Flory 近似では $N^{-4/5}$ | [04](./02_universal_many_chains_and_dynamics/04_solution_crossover_and_flory_screening.ipynb) |
 | **準希薄溶液（良溶媒）** | 相関長 $\xi$ / 浸透圧 $\Pi$ | $\xi \sim \phi^{-\nu/(3\nu-1)} \approx \phi^{-0.77}$ / $\Pi \sim \phi^{3\nu/(3\nu-1)} \approx \phi^{2.31}$ | Flory 近似：$\xi \sim \phi^{-3/4},\ \Pi \sim \phi^{9/4}$ | [04](./02_universal_many_chains_and_dynamics/04_solution_crossover_and_flory_screening.ipynb) |
