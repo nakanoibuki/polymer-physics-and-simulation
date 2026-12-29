@@ -37,7 +37,7 @@
 
 ### 第1部：普遍性の幹（第1〜2章）
 - **理想鎖の自由エネルギーとランジュバン弾性**（[01](./01_universal_single_chain/01_ideal_chain_and_entropic_elasticity.ipynb)）：
-  $$F(R) = F_0 + \frac{3 k_B T}{2 N b^2} R^2, \qquad \frac{\langle z \rangle}{N b} = \mathcal{L}\!\left(\frac{f b}{k_B T}\right) = \coth x - \frac{1}{x}$$
+  $$F(R) = F_0 + \frac{3 k_B T}{2 N b^2} R^2, \qquad \frac{\langle z \rangle}{N b} = L\!\left(\frac{f b}{k_B T}\right) = \coth x - \frac{1}{x}$$
 - **Flory の排除体積自由エネルギー**（[02](./01_universal_single_chain/02_excluded_volume_and_saw_mc.ipynb), [03](./01_universal_single_chain/03_blob_concept_and_coil_globule.ipynb)）：
   $$\frac{F(R)}{k_B T} \simeq \frac{R^2}{N b^2} + v \frac{N^2}{R^d} + w \frac{N^3}{R^{2d}} \quad \Longrightarrow \quad \nu_F = \frac{3}{d+2}$$
 - **RPA 構造因子 & 太田–大野（1982）浸透圧クロスオーバー式**（[04](./02_universal_many_chains_and_dynamics/04_solution_crossover_and_flory_screening.ipynb)）：
