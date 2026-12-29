@@ -1,6 +1,6 @@
 # 高分子理論・シミュレーション 参考文献ガイド（教科書・原著初出・最新研究）
 
-本リポジトリの全 7 章・29 事例（[`01`](./01_universal_single_chain/01_ideal_chain_and_entropic_elasticity.ipynb)〜[`29`](./07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb)）を通して参照すべき文献を、**① 定評のある教科書・総説**、**② アイデアの初出となった古典・原著論文**、**③ 近年の重要展開・最新研究** の 3 層で体系的に整理したガイドです。
+本リポジトリの全 8 章・33 事例（[`01`](./01_universal_single_chain/01_ideal_chain_and_entropic_elasticity.ipynb)〜[`33`](./08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb)）を通して参照すべき文献を、**① 定評のある教科書・総説**、**② アイデアの初出となった古典・原著論文**、**③ 近年の重要展開・最新研究** の 3 層で体系的に整理したガイドです。
 
 - 全体地図・ノートブック目次：[README.md](./README.md)
 - 全章横断の核公式・スケーリング早見表：[CHEATSHEET.md](./CHEATSHEET.md)
@@ -287,6 +287,36 @@
 #### 近年の重要成果・最新研究
 - **M. V. Kompaniets and E. Panzer**, *"Minimally subtracted six-loop renormalization of $O(n)$-symmetric $\phi^4$ theory and critical exponents"*, *Phys. Rev. D* **96**, 036016 (2017). — 6-loop $\epsilon$ 展開＋ボレル再総和により $n \to 0$（SAW）の臨界指数 $\nu$ を場の理論から最高精度算出。
 - **M. Zhong et al.** (*Science* **353**, 1264, 2016) ／ **R. V. Pappu et al.** (*Chem. Rev.* **123**, 8945, 2023) — それぞれ古典カスケード理論を超える「ループ欠陥を含む現実網目（RENT）」および「多価会合による生体凝縮体のパーコレーション＋相分離」への現代的展開。
+
+---
+
+---
+
+## 発展編：非平衡・動的網目・フロンティア基礎
+
+### 第 8 章：アクティブ鎖・過渡網目・非マルコフ粗視化・配列＆相関輸送
+
+対応ノートブック：[30 アクティブ高分子](./08_frontiers_nonequilibrium_and_dynamic_networks/30_active_polymers_and_nonequilibrium.ipynb) ／ [31 過渡網目・Sticky Rouse・ヴィトリマー](./08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb) ／ [32 Mori-Zwanzig・GLE](./08_frontiers_nonequilibrium_and_dynamic_networks/32_mori_zwanzig_and_gle_coarse_graining.ipynb) ／ [33 配列 SCD・相関 SPE](./08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb)
+
+#### 統一枠組み・教科書・大総説
+- **H. C. Öttinger**, *Beyond Equilibrium Thermodynamics*, Wiley (2005) — 非平衡・非線形・反応を熱力学整合に統合する **GENERIC 形式**。
+- **A. Onuki**, *Phase Transition Dynamics*, Cambridge Univ. Press (2002) — 非平衡相分離・流動カップリングの大著。
+- **M. C. Marchetti et al.**, *"Hydrodynamics of soft active matter"*, *Rev. Mod. Phys.* **85**, 1143–1189 (2013) ／ **R. G. Winkler & G. Gompper**, *"The physics of active polymers and filaments"*, *J. Chem. Phys.* **153**, 040901 (2020).
+- **T. C. B. McLeish**, *"Tube theory of entangled polymer dynamics"*, *Adv. Phys.* **51**(6), 1379–1527 (2002) ／ **J. M. Dealy, D. J. Read, & R. G. Larson**, *Structure and Rheology of Molten Polymers* (2nd ed.), Hanser (2018).
+
+#### 原著・古典論文
+- **過渡網目（TNT）・Sticky Rouse・力誘起解離 [31]**：
+  - **M. S. Green & A. V. Tobolsky**, *J. Chem. Phys.* **14**, 80–92 (1946) ／ **M. Yamamoto**, *J. Phys. Soc. Jpn.* **11**, 413–421 (1956)（TNT の基礎と非線形一般化）.
+  - **G. I. Bell**, *Science* **200**(4342), 618–627 (1978)（Bell の力誘起結合解離則）.
+  - **L. Leibler, M. Rubinstein, & R. H. Colby**, *Macromolecules* **24**(16), 4701–4707 (1991)（Sticky Reptation / Sticky Rouse）.
+  - **F. Tanaka & S. F. Edwards**, *Macromolecules* **25**(5), 1516–1523 (1992)（物理ゲルの過渡網目理論）.
+  - **F. J. Vernerey, R. Long, & R. Brighenti**, *J. Mech. Phys. Solids* **107**, 1–20 (2017)（現代連続体 TNT）.
+- **Mori-Zwanzig 射影・GLE [32]**：
+  - **R. Zwanzig**, *Phys. Rev.* **124**, 983–992 (1961) ／ **H. Mori**, *Prog. Theor. Phys.* **33**(3), 423–455 (1965).
+- **配列制御ヘテロ高分子・相関イオン輸送 [33]**：
+  - **R. K. Das & R. V. Pappu**, *Proc. Natl. Acad. Sci. USA* **110**(33), 13392–13397 (2013)（電荷パターン指標 $\kappa$）.
+  - **L. Sawle & K. Ghosh**, *J. Chem. Phys.* **143**(8), 085101 (2015)（SCD 指標）.
+  - **K. D. Fong, J. Self, K. M. Diederichsen, B. M. Wood, B. D. McCloskey, & K. A. Persson**, *Macromolecules* **53**(11), 4141–4157 (2020)（Onsager 輸送行列と負の輸率）.
 
 ---
 

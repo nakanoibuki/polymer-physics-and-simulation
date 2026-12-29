@@ -2,7 +2,7 @@
 
 [README（全体地図・目次）へ戻る](./README.md)
 
-全7章・29事例で扱う**主要数式・スケーリング指数・無次元パラメータ・シミュレーション手法の使い分け**を1ページで俯瞰できるクイックリファレンスです。
+全8章・33事例で扱う**主要数式・スケーリング指数・無次元パラメータ・シミュレーション手法の使い分け**を1ページで俯瞰できるクイックリファレンスです。
 
 ---
 
@@ -79,6 +79,16 @@
 - **レプリカトリック（Deam-Edwards）**（[28](./07_mathematical_statistical_physics/28_replica_theory_and_quenched_networks.ipynb)）& **カスケード不動点・物理ゲル**（[29](./07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb)）：
   $$\langle \ln Z \rangle = \lim_{n\to 0}\frac{\langle Z^n\rangle - 1}{n}, \qquad u = (1 - p + pu)^{f-1},\quad \frac{p}{(1-p)^2} = f \lambda(T)\phi$$
 
+### 発展・第8章：非平衡・動的網目・フロンティア基礎
+- **Active Rouse モード定常分散**（[30](./08_frontiers_nonequilibrium_and_dynamic_networks/30_active_polymers_and_nonequilibrium.ipynb)）：
+  $$\langle X_{p,\alpha}^2 \rangle = \langle X_{p,\alpha}^2 \rangle_{\mathrm{eq}} \left[ 1 + \frac{D_a/(\zeta k_B T)}{1 + \tau_a / \tau_p} \right]$$
+- **過渡網目理論（TNT）＋ Bell–Evans 解離則 & Sticky Rouse 緩和**（[31](./08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb)）：
+  $$\partial_t \phi + \nabla\cdot(\mathbf{K}\mathbf{r}\phi) = \alpha\phi_{\mathrm{eq}} - \beta(\mathbf{r})\phi, \qquad \beta(f) = \beta_0 \exp\!\left(\frac{f\Delta x^\ddagger}{k_B T}\right), \qquad \tau_{\mathrm{SR}} = \tau_b N_s^2$$
+- **Mori-Zwanzig 一般化ランジュバン方程式（GLE）と第 2 種 FDT**（[32](./08_frontiers_nonequilibrium_and_dynamic_networks/32_mori_zwanzig_and_gle_coarse_graining.ipynb)）：
+  $$M \dot{\mathbf{V}} = \mathbf{F}^{\mathrm{PMF}} - \int_0^t K(t-s)\mathbf{V}(s)\,ds + \mathbf{F}^R(t), \qquad \langle F_\alpha^R(t) F_\beta^R(0)\rangle = k_B T K(|t|)\delta_{\alpha\beta}$$
+- **電荷配列指標 SCD & SPE Onsager 輸率**（[33](./08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb)）：
+  $$\mathrm{SCD} = \frac{1}{N}\sum_{i>j} q_i q_j \sqrt{i-j}, \qquad H^{-1} = \frac{\sigma_{\mathrm{true}}}{\sigma_{\mathrm{NE}}}, \qquad t_+^{\mathrm{true}} = \frac{L_{++} - L_{+-}}{L_{++} + L_{--} - 2 L_{+-}}$$
+
 ---
 
 ## 3. シミュレーション手法の選定ガイド（早見表）
@@ -108,3 +118,5 @@
 | $L / l_p$ | 鎖の柔軟度比 | 全長 / 持続長（$b = 2 l_p$） | $L \ll l_p$ 剛体棒、$L \gg l_p$ 曲がりやすいガウス鎖（普遍性領域） |
 | $\xi_M = l_B / b$ | Manning パラメータ | Bjerrum 長 / 電荷間隔 | $\xi_M > 1$ で対イオン凝縮が発生 |
 | $\mu = M_n / M_w$ | 多分散度指標 | 数平均 / 重量平均分子量（$\mathrm{PDI}^{-1}$） | $\mu = 1$ 単分散、$\mu = 1/2$ 指数分布（重縮合・大カノニカル） |
+| $\tau_a / \tau_R$ | アクティブ持続時間比 | 駆動力相関時間 / Rouse 時間 | $\tau_a \ll \tau_R$ ほぼ有効温度、$\tau_a \sim \tau_R$ 強い非平衡膨潤・超拡散 |
+| $H^{-1},\ t_+^{\mathrm{true}}$ | 逆 Haven 比・真の輸率 | $\sigma_{\mathrm{true}}/\sigma_{\mathrm{NE}}$, $(L_{++}-L_{+-})/\sigma_{\mathrm{true}}$ | イオン対で $H^{-1} < 1$、負帯電 3 量体優位で $t_+^{\mathrm{true}} < 0$ |

@@ -16,16 +16,16 @@
 2. **非平衡・アクティブ・反応の物理**：アクティブポリマー、クロマチン・生体凝縮体、動的共有結合交換（ヴィトリマー）、力誘起化学反応（メカノケミストリー）
 3. **非自明な構造・トポロジー・配列**：環状高分子・ポリカテナン・機械的インターロック網目、配列制御合成高分子、強相関イオン輸送高分子
 
-### 本コレクションの 7 章との対応マップ
+### 本コレクションの 8 章との対応マップ
 
 | 今後の重点潮流（2027〜2031） | 土台となる本コレクションの該当事例 | 突破すべき古典理論の壁 |
 | :--- | :--- | :--- |
-| **1. 基盤 MLIP ＆ ダイナミクス保存 CG** | [`09`](./03_microscopic_details/09_all_atom_md_principles.ipynb), [`10`](./03_microscopic_details/10_bottom_up_coarse_graining_ibi.ipynb), [`14`](./03_microscopic_details/14_materials_informatics_and_mlip.ipynb) | 力場精度 vs 時間スケールの壁、粗視化での時間加速 |
-| **2. アクティブ鎖・クロマチン・生体凝縮体** | [`06`](./02_universal_many_chains_and_dynamics/06_rouse_and_zimm_dynamics.ipynb), [`15`](./04_phase_separation_and_self_assembly/15_flory_huggins_and_phase_diagram.ipynb), [`27`](./07_mathematical_statistical_physics/27_loop_entropy_and_helix_coil.ipynb), [`29`](./07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb) | 平衡 Flory-Huggins・詳細釣り合いの破れ |
-| **3. ヴィトリマー / CANs・循環高分子設計** | [`11`](./03_microscopic_details/11_glass_transition_and_cage_effect.ipynb), [`20`](./05_rheology_and_viscoelasticity/20_linear_viscoelasticity.ipynb), [`22`](./06_networks_gels_and_fracture/22_gelation_and_percolation.ipynb), [`25`](./06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb) | 静的架橋網目仮定、$T_g$（WLF）と $T_v$（Arrhenius）の競合 |
+| **1. 基盤 MLIP ＆ ダイナミクス保存 CG** | [`09`](./03_microscopic_details/09_all_atom_md_principles.ipynb), [`10`](./03_microscopic_details/10_bottom_up_coarse_graining_ibi.ipynb), [`14`](./03_microscopic_details/14_materials_informatics_and_mlip.ipynb), **[`32`](./08_frontiers_nonequilibrium_and_dynamic_networks/32_mori_zwanzig_and_gle_coarse_graining.ipynb)** | 力場精度 vs 時間スケールの壁、粗視化での時間加速 |
+| **2. アクティブ鎖・クロマチン・生体凝縮体** | [`06`](./02_universal_many_chains_and_dynamics/06_rouse_and_zimm_dynamics.ipynb), [`15`](./04_phase_separation_and_self_assembly/15_flory_huggins_and_phase_diagram.ipynb), [`27`](./07_mathematical_statistical_physics/27_loop_entropy_and_helix_coil.ipynb), [`29`](./07_mathematical_statistical_physics/29_cascade_theory_and_physical_gels.ipynb), **[`30`](./08_frontiers_nonequilibrium_and_dynamic_networks/30_active_polymers_and_nonequilibrium.ipynb)** | 平衡 Flory-Huggins・詳細釣り合いの破れ |
+| **3. ヴィトリマー / CANs・循環高分子設計** | [`11`](./03_microscopic_details/11_glass_transition_and_cage_effect.ipynb), [`20`](./05_rheology_and_viscoelasticity/20_linear_viscoelasticity.ipynb), [`22`](./06_networks_gels_and_fracture/22_gelation_and_percolation.ipynb), [`25`](./06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb), **[`31`](./08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb)** | 静的架橋網目仮定、$T_g$（WLF）と $T_v$（Arrhenius）の競合 |
 | **4. 非自明トポロジー（環状・カテナン・MINs）** | [`07`](./02_universal_many_chains_and_dynamics/07_entanglement_and_reptation_tube_model.ipynb), [`13`](./03_microscopic_details/13_polyelectrolytes_and_topology.ipynb), [`21`](./05_rheology_and_viscoelasticity/21_nonlinear_rheology_constitutive_models.ipynb), [`23`](./06_networks_gels_and_fracture/23_rubber_elasticity_and_hyperelasticity.ipynb) | 鎖端を前提とするレプテーション管モデル・古典ゴム弾性 |
-| **5. メカノケミストリー ＆ 欠陥活用破壊物理** | [`25`](./06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb), [`28`](./07_mathematical_statistical_physics/28_replica_theory_and_quenched_networks.ipynb) | 均一鎖を仮定する古典 Lake-Thomas 理論 |
-| **6. 配列制御高分子 ＆ 固体高分子電解質（SPE）** | [`13`](./03_microscopic_details/13_polyelectrolytes_and_topology.ipynb), [`14`](./03_microscopic_details/14_materials_informatics_and_mlip.ipynb), [`17`](./04_phase_separation_and_self_assembly/17_block_copolymer_scft.ipynb) | ホモポリマー普遍性・希薄イオン輸送理論の破綻 |
+| **5. メカノケミストリー ＆ 欠陥活用破壊物理** | [`25`](./06_networks_gels_and_fracture/25_network_deformation_and_fracture.ipynb), [`28`](./07_mathematical_statistical_physics/28_replica_theory_and_quenched_networks.ipynb), **[`31`](./08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb)** | 均一鎖を仮定する古典 Lake-Thomas 理論 |
+| **6. 配列制御高分子 ＆ 固体高分子電解質（SPE）** | [`13`](./03_microscopic_details/13_polyelectrolytes_and_topology.ipynb), [`14`](./03_microscopic_details/14_materials_informatics_and_mlip.ipynb), [`17`](./04_phase_separation_and_self_assembly/17_block_copolymer_scft.ipynb), **[`33`](./08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb)** | ホモポリマー普遍性・希薄イオン輸送理論の破綻 |
 
 ---
 

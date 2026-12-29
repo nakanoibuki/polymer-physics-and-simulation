@@ -2,10 +2,10 @@
 
 高分子物理学および高分子シミュレーションの主流な理論・計算手法を、**「どんな時に使えて、どこまで分かるのか」「どういう原理で動いているのか」**が俯瞰できるように体系化したリファレンス＆最小実装集です。
 
-> **現在のステータス**：全7章・29事例すべてについて、6部構成の理論解説・最小シミュレーション実装・定量物理チェック・実行結果（標準出力とグラフ画像）の埋め込みまで完了・検証済みです。さらに **17 枚の模式図・概念図** と **3 本の物理シミュレーションアニメーション GIF**（`images/` 配下）、および全章横断の **[総まとめチートシート（CHEATSHEET.md）](./CHEATSHEET.md)** を完備しています。GitHub や Google Colab（各リンク横のバッジ）から開けば、再実行しなくてもすぐにすべての図表・アニメーション・検証ログを閲覧できます。
+> **現在のステータス**：全8章・33事例すべてについて、6部構成の理論解説・最小シミュレーション実装・定量物理チェック・実行結果（標準出力とグラフ画像）の埋め込みまで完了・検証済みです。さらに **21 枚の模式図・概念図** と **3 本の物理シミュレーションアニメーション GIF**（`images/` 配下）、および全章横断の **[総まとめチートシート（CHEATSHEET.md）](./CHEATSHEET.md)** を完備しています。GitHub や Google Colab（各リンク横のバッジ）から開けば、再実行しなくてもすぐにすべての図表・アニメーション・検証ログを閲覧できます。
 
-- **クイックリファレンス**：全7章の主要数式・スケーリング指数・無次元数・手法選定表を1ページにまとめた **[CHEATSHEET.md](./CHEATSHEET.md)** もあわせてご活用ください。
-- **参考文献ガイド**：定番教科書・アイデア初出の原著論文・近年の最新研究を全7章・29事例に対応づけて整理した **[REFERENCES.md](./REFERENCES.md)** を用意しています。
+- **クイックリファレンス**：全8章の主要数式・スケーリング指数・無次元数・手法選定表を1ページにまとめた **[CHEATSHEET.md](./CHEATSHEET.md)** もあわせてご活用ください。
+- **参考文献ガイド**：定番教科書・アイデア初出の原著論文・近年の最新研究を全8章・33事例に対応づけて整理した **[REFERENCES.md](./REFERENCES.md)** を用意しています。
 - **今後の研究潮流（2027〜2031）**：2024〜2026 年の主要ロードマップ・大総説をもとに今後 5 年の重要方向性をまとめた **[FUTURE_DIRECTIONS.md](./FUTURE_DIRECTIONS.md)** もあわせてご覧ください。
 - **手書き理論ワークシート（試作版）**：紙やタブレットに手で式変形を書いて頭に入れるための第1章ワークシート **[01_universal_single_chain.pdf](./worksheets/01_universal_single_chain.pdf)**（[解答・導出解説 MD](./worksheets/answers/01_universal_single_chain_ans.md)）を用意しています。
 
@@ -23,17 +23,21 @@ flowchart TB
     MICRO["【第2部：ミクロ方向へ潜る (Zooming In)】<br/>普遍性が破れる領域と化学的個性<br/>持続長(WLC)・全原子MD・粗視化(IBI)・Tg・結晶化・電解質・MLIP"]
     MACRO["【第3部：マクロ現象へ広がる (Zooming Out)】<br/>鎖の集合体が生む構造・流動・力学<br/>相分離・SCFT・DPD・ブラシ・粘弾性・ゲル化・ゴム弾性・破壊"]
     MATH["【補論・第7章：数理統計力学の深化】<br/>普遍性の裏付けと高分子が生んだ理論物理<br/>繰り込み群(RG)・ループエントロピー・レプリカ理論・カスケード分岐過程"]
+    FRONT["【発展・第8章：非平衡・動的網目・フロンティア基礎】<br/>今後5年の主戦場への橋渡し<br/>Active Rouse・過渡網目(TNT)/ヴィトリマー・Mori-Zwanzig(GLE)・配列SCD/相関SPE"]
 
     CORE -->|"化学種・局所構造を取り戻す"| MICRO
     CORE -->|"多数鎖・界面・流動・架橋へ展開"| MACRO
     MATH -.->|"普遍性・相転移・網目統計の数理基盤"| CORE
     MATH -.->|"DNA融解・加硫ゴム・物理ゲルへ直結"| MACRO
+    CORE -.->|"非平衡・非マルコフ・結合組み替え・配列へ拡張"| FRONT
+    MACRO -.->|"ヴィトリマー・大変形TNT・SPEへ接続"| FRONT
 ```
 
 - **第1部（普遍性の幹）**：化学式の違いを忘れたスケールで成立するスケーリング則・ブロブ描像・絡み合いの本質を掴みます。
 - **第2部（ミクロ方向へ）**：普遍指数だけでは決まらない「具体的な材料の $T_g$、硬さ、相溶性 $\chi$、結晶構造、静電効果」を扱うためにミクロ詳細へ潜ります。
 - **第3部（マクロ現象へ）**：長い鎖が多数集まり、混ざり、流れ、架橋されることで立ち現れる相分離・自己組織化・粘弾性・ゴム・ゲル・破壊を辿ります。
 - **補論・第7章（数理統計力学の深化）**：普遍性の数学的根拠である繰り込み群（RG）と、高分子統計力学を特徴づける「ループ・レプリカ・カスケード」の3大理論を独立して深掘りします。
+- **発展・第8章（非平衡・動的網目・フロンティア基礎）**：今後 5 年（2027〜2031 年）の最前線研究の土台となるアクティブ鎖・過渡網目（TNT）／ヴィトリマー・Mori-Zwanzig 粗視化（GLE）・配列制御＆相関イオン輸送を最小実装で押さえます。
 
 ---
 
@@ -59,6 +63,7 @@ flowchart TB
 | **メソスケール（ドメイン）** | $10\,\text{nm}\text{–}10\,\mu\text{m}$ | $10^{-6}\text{–}10^{1}\,\text{s}$ | 粗視化粒子、濃度場 | Flory-Huggins、SCFT、DPD、Phase-Field (Cahn-Hilliard)、ブラシ理論 | `15`–`19` |
 | **マクロ（連続体・ネットワーク）** | $1\,\mu\text{m}\text{–}1\,\text{m}$ | $10^{-3}\text{–}10^{6}\,\text{s}$ | 応力テンソル、ひずみ場、架橋網目 | 粘弾性構成則、超弾性体、パーコレーション、Flory-Rehner、破壊モデル | `20`–`25` |
 | **数理統計力学（スケール横断）** | 単鎖〜臨界点・網目全体 | 平衡統計・臨界現象 | 粗視化流れ、ループ重み、レプリカ場、分岐確率母関数 | 繰り込み群（RG）、Poland-Scheraga、Deam-Edwards、カスケード理論 | `26`–`29` |
+| **非平衡・動的網目・フロンティア** | 単鎖・イオン対〜連続体 | 非平衡・反応・記憶 | アクティブ雑音、動的架橋、記憶核、配列・イオン相関 | Active Rouse、TNT / Sticky Rouse / ヴィトリマー、Mori-Zwanzig GLE、SCD / Onsager SPE | `30`–`33` |
 
 ---
 
@@ -78,6 +83,7 @@ flowchart TB
 | 電荷を持つ高分子や分岐・環状鎖の特殊性を知りたい | 高分子電解質（Debye遮蔽/Manning凝縮）、トポロジー | `13` |
 | 架橋によるゲル化点・ゴムの硬さ・ゲルの膨潤・破壊を知りたい | パーコレーション、ゴム弾性、Flory-Rehner、バネネットワーク破壊 | `22`, `23`, `24`, `25` |
 | なぜ化学構造を忘れて普遍指数が出るのか、DNA融解・不規則網目・物理ゲルの数理を知りたい | 繰り込み群（RG）、ループエントロピー、レプリカ理論、カスケード分岐過程 | `26`, `27`, `28`, `29` |
+| アクティブ鎖・クロマチン、ヴィトリマーや過渡網目、粗視化の時間加速、配列制御や電池用 SPE を学びたい | Active Rouse、過渡網目理論（TNT）/ Sticky Rouse、Mori-Zwanzig GLE、SCD / Onsager 輸送行列 | `30`, `31`, `32`, `33` |
 
 ---
 
@@ -94,7 +100,7 @@ flowchart TB
 
 ---
 
-## 全7章・29事例 目次
+## 全8章・33事例 目次
 
 *※ 目次内の `[図解]` は模式図・概念図、`[GIF]` は動く物理シミュレーションアニメーション付きノートブックを示します（すべて `images/` 配下に格納）。*
 
@@ -158,9 +164,19 @@ flowchart TB
 
 ---
 
+### 発展編：非平衡・動的網目・フロンティア基礎（2027〜2031 年の重要潮流）
+
+#### 第8章：非平衡・アクティブ・動的網目・配列＆相関輸送 (`08_frontiers_nonequilibrium_and_dynamic_networks/`)
+30. [30_active_polymers_and_nonequilibrium.ipynb](./08_frontiers_nonequilibrium_and_dynamic_networks/30_active_polymers_and_nonequilibrium.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/08_frontiers_nonequilibrium_and_dynamic_networks/30_active_polymers_and_nonequilibrium.ipynb) `[図解]` — **アクティブ高分子と非平衡ダイナミクス**（Active Rouse / AOUP 雑音、詳細釣り合い・単一有効温度の破綻、超拡散、クロマチン）
+31. [31_transient_network_and_sticky_rouse.ipynb](./08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/08_frontiers_nonequilibrium_and_dynamic_networks/31_transient_network_and_sticky_rouse.ipynb) `[図解]` — **過渡網目理論（TNT）・Sticky Rouse・ヴィトリマー**（FENE-P＋Bell–Evans 力誘起解離による応力オーバーシュート・せん断減粘、Sticky Rouse 2 段階緩和、$T_g$ vs $T_v$）
+32. [32_mori_zwanzig_and_gle_coarse_graining.ipynb](./08_frontiers_nonequilibrium_and_dynamic_networks/32_mori_zwanzig_and_gle_coarse_graining.ipynb) `[図解]` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/08_frontiers_nonequilibrium_and_dynamic_networks/32_mori_zwanzig_and_gle_coarse_graining.ipynb) — **非マルコフ粗視化と一般化ランジュバン方程式（GLE）**（Mori-Zwanzig 射影・Volterra 逆抽出による記憶核 $K(t)$・第 2 種 FDT・粗視化時間加速の解消）
+33. [33_sequence_heteropolymers_and_ion_transport.ipynb](./08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nakanoibuki/polymer-physics-and-simulation/blob/main/08_frontiers_nonequilibrium_and_dynamic_networks/33_sequence_heteropolymers_and_ion_transport.ipynb) `[図解]` — **配列制御ヘテロ高分子（SCD）と相関イオン輸送（SPE）**（電荷配列による折りたたみ・反高分子電解質効果、Onsager 輸送行列・Nernst-Einstein 破綻・負の輸率 $t_+ < 0$）
+
+---
+
 ## 図解・アニメーション一覧（`images/`）
 
-- **模式図・概念図（全17枚・全7章カバー）**：`01`（開鎖エントロピー弾性）、`03`（コイル-グロビュール＆張力ブロブ）、`04`（溶液濃度クロスオーバー＆Flory遮蔽）、`07`（レプテーション管モデル）、`08`（WLC持続長）、`10`（全原子→粗視化IBI）、`11`（ガラス転移ケージ効果）、`12`（半結晶階層構造）、`17`（ジブロックミクロ相分離形態）、`19`（マッシュルーム vs ブラシ）、`20`（線形粘弾性4領域）、`23`（アフィン vs ファントム網目）、`25`（Lake-Thomas破壊機構）、`26`（RG粗視化と普遍不動点）、`27`（DNA融解ループバブル）、`28`（凍結 vs 焼鈍＆レプリカ構成）、`29`（カスケード分岐木と弾性有効鎖）
+- **模式図・概念図（全21枚・全8章カバー）**：`01`（開鎖エントロピー弾性）、`03`（コイル-グロビュール＆張力ブロブ）、`04`（溶液濃度クロスオーバー＆Flory遮蔽）、`07`（レプテーション管モデル）、`08`（WLC持続長）、`10`（全原子→粗視化IBI）、`11`（ガラス転移ケージ効果）、`12`（半結晶階層構造）、`17`（ジブロックミクロ相分離形態）、`19`（マッシュルーム vs ブラシ）、`20`（線形粘弾性4領域）、`23`（アフィン vs ファントム網目）、`25`（Lake-Thomas破壊機構）、`26`（RG粗視化と普遍不動点）、`27`（DNA融解ループバブル）、`28`（凍結 vs 焼鈍＆レプリカ構成）、`29`（カスケード分岐木と弾性有効鎖）、`30`（Active Rouse と詳細釣り合いの破れ）、`31`（TNT・Sticky Rouse・ヴィトリマー）、`32`（Mori-Zwanzig 射影と GLE）、`33`（配列 SCD ＆ SPE 相関イオン輸送）
 - **物理シミュレーションアニメーション GIF（全3本）**：
   - [`images/07_reptation_tube_escape.gif`](./images/07_reptation_tube_escape.gif)（レプテーション管脱出＋Doi-Edwards $\psi(t)$）
   - [`images/16_spinodal_decomposition.gif`](./images/16_spinodal_decomposition.gif)（2D Cahn-Hilliard スピノーダル分解：共連続 vs 液滴）
