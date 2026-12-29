@@ -85,19 +85,24 @@
 - **de Gennes (1979)** Ch. I（理想鎖・Flory スケーリング・ブロブの原典）
 - **Rubinstein & Colby (2003)** Ch. 2–3（理想鎖、実在鎖、熱ブロブ・張力ブロブ）
 - **Yamakawa & Yoshizaki (2016)** Ch. 1, 6（二定数理論 $z$ と摂動論・実験検証）
+- **N. Madras and G. Slade**, *The Self-Avoiding Walk*, Birkhäuser (1993) ／ **G. F. Lawler and V. Limic**, *Random Walk: A Modern Introduction*, Cambridge University Press (2010)（ランダムウォーク・自己回避歩行の厳密数学理論の定番書）
 
 #### アイデアの初出・古典原著論文
 - **W. Kuhn**, *"Über die Gestalt fadenförmiger Moleküle in Lösungen"*, *Kolloid-Z.* **68**(1), 2–15 (1934). — ランダムコイル模型・クーン長の初出。
 - **P. J. Flory**, *"The Configuration of Real Polymer Chains"*, *J. Chem. Phys.* **17**, 303–310 (1949). — 排除体積指数 $\nu_F = 3/5$ を導いた Flory 自由エネルギー論の初出。
+- **M. D. Donsker**, *"An invariance principle for certain probability limit theorems"*, *Mem. Amer. Math. Soc.* **6**, 1–12 (1951). — **ドンスカーの不変原理**（ステップ分布の細部に依らずランダムウォーク経路全体がブラウン運動＝ガウス鎖へ収束する数学的証明）。
 - **M. Fixman**, *"Excluded Volume in Polymer Chains"*, *J. Chem. Phys.* **23**, 1656–1659 (1955). — 排除体積の摂動展開と **Fixman パラメータ $z$（二定数理論）** の出発点。
 - **P. Pincus**, *"Excluded Volume Effects and Stretched Polymer Chains"*, *Macromolecules* **9**(3), 386–388 (1976). — **張力ブロブ（Pincus blob）** と非線形伸長 $R \sim f^{2/3}$ の初出。
 - **I. M. Lifshitz, A. Yu. Grosberg, and A. R. Khokhlov**, *"Some problems of the statistical physics of polymer chains with volume interaction"*, *Rev. Mod. Phys.* **50**, 683–713 (1978). — コイル-グロビュール転移の統計力学理論を確立した大総説。
 - **N. Madras and A. D. Sokal**, *"The Pivot Algorithm: A Highly Efficient Monte Carlo Method for the Self-Avoiding Walk"*, *J. Stat. Phys.* **50**, 109–186 (1988). — SAW の高速エルゴード計算を実現した **Pivot 法 MC** の理論的基礎。
+- **T. Hara and G. Slade**, *"Self-avoiding walk in five or more dimensions. I. The critical behaviour"*, *Commun. Math. Phys.* **147**(1), 101–136 (1992). — **レース展開**により $d \ge 5$ の SAW が厳密に理想鎖指数 $\nu = 1/2$ に従うことを証明。
 
-#### 近年の重要成果・最新研究
+#### 近年の重要成果・最新研究（数値物理＆厳密確率論）
+- **G. F. Lawler, O. Schramm, and W. Werner**, *"On the scaling limit of planar self-avoiding walk"*, *Proc. Sympos. Pure Math.* **72**, Amer. Math. Soc. (2004). — 2 次元 SAW のスケーリング極限が **$\mathrm{SLE}_{8/3}$** に収束する予想を定式化。
 - **N. Clisby**, *"Accurate Estimate of the Critical Exponent $\nu$ for Self-Avoiding Walks via a Fast Implementation of the Pivot Algorithm"*, *Phys. Rev. Lett.* **104**, 055702 (2010). DOI: `10.1103/PhysRevLett.104.055702` — 動的木構造（SAW-tree）により $N \sim 3.3 \times 10^7$ まで到達し、3 次元 SAW 指数 $\nu = 0.587597(7)$ を超高精度決定。
+- **H. Duminil-Copin and S. Smirnov**, *"The connective constant of the honeycomb lattice equals $\sqrt{2+\sqrt{2}}$"*, *Ann. of Math.* **175**(3), 1653–1665 (2012). — 離散正則性を用いて 2 次元蜂の巣格子 SAW の結合定数を厳密証明（フィールズ賞受賞業績）。
+- **R. Bauerschmidt, D. C. Brydges, and G. Slade**, *"Critical Two-Point Function of the 4-Dimensional Weakly Self-Avoiding Walk"*, *Commun. Math. Phys.* **338**(1), 169–193 (2015). — 上部臨界次元 $d = 4$ の弱自己回避歩行に対する厳密繰り込み群解析。
 - **N. Clisby and B. Dünweg**, *"High-precision estimate of the hydrodynamic radius for self-avoiding walks"*, *Phys. Rev. E* **94**, 052102 (2016). — 流体力学的半径との普遍比 $R_g/R_H$ を高精度決定。
-- **G. Tesei, A. I. Trolle, N. Jonsson, J. Betz, F. E. Knudsen, F. Pesce, K. E. Johansson, and K. Lindorff-Larsen**, *"Conformational ensembles of the human intrinsically disordered proteome"*, *Nature* **626**, 897–904 (2024). — ヒト全天然変性タンパク質領域（約 28,000 配列）の配座アンサンブルを粗視化 MD（CALVADOS）で計算し、単鎖 Flory スケーリング指数 $\nu$ が生体機能・局在・相分離傾向と直結することを示した最新成果。
 
 ---
 
@@ -192,6 +197,7 @@
 - **S. Lee, M. J. Bluemle, and F. S. Bates**, *"Discovery of a Frank-Kasper $\sigma$ Phase in Sphere-Forming Block Copolymer Melts"*, *Science* **330**(6002), 349–353 (2010). — ブロック共重合体の自己組織化で金属合金様の複雑 **Frank-Kasper $\sigma$ 相** を発見し、ソフト準結晶研究の潮流を開拓。
 - **J.-M. Choi, A. S. Holehouse, and R. V. Pappu**, *"Physical Principles Underlying the Complex Biology of Intracellular Phase Transitions"*, *Annu. Rev. Biophys.* **49**, 107–133 (2020). DOI: `10.1146/annurev-biophys-121219-081629` — 細胞内液-液相分離（LLPS）を高分子物理の **Stickers-and-Spacers 描像** で定式化。
 - **R. V. Pappu, S. R. Cohen, F. Dar, M. Farag, and M. Kar**, *"Phase Transitions of Associative Biomacromolecules"*, *Chem. Rev.* **123**(14), 8945–8987 (2023). DOI: `10.1021/acs.chemrev.2c00814` — 生体高分子凝縮体における相分離とパーコレーション（ネットワーク形成）の結合転移を総括。
+- **G. Tesei, A. I. Trolle, N. Jonsson, J. Betz, F. E. Knudsen, F. Pesce, K. E. Johansson, and K. Lindorff-Larsen**, *"Conformational ensembles of the human intrinsically disordered proteome"*, *Nature* **626**, 897–904 (2024). — ヒト全天然変性タンパク質領域（約 28,000 配列）の配座アンサンブルを粗視化 MD（CALVADOS）で網羅計算し、配列依存の見かけの Flory 指数 $\nu$ と細胞内相分離傾向・機能局在の対応を実証。
 - **G. H. Fredrickson and K. T. Delaney**, *Field-Theoretic Simulations in Soft Matter and Quantum Fluids*, Oxford University Press (2023). — 複素ランジュバン FTS による大規模メソスケール計算の最新体系書。
 
 ---
