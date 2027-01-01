@@ -8,6 +8,7 @@
 - **参考文献ガイド**：定番教科書・アイデア初出の原著論文・近年の最新研究を全8章・33事例に対応づけて整理した **[REFERENCES.md](./REFERENCES.md)** を用意しています。
 - **今後の研究潮流（2027〜2031）**：2024〜2026 年の主要ロードマップ・大総説をもとに今後 5 年の重要方向性をまとめた **[FUTURE_DIRECTIONS.md](./FUTURE_DIRECTIONS.md)** もあわせてご覧ください。
 - **手書き理論ワークシート（全8章完結）**：紙やタブレットに手で式変形を書いて頭に入れるための A4×2ページ演習 PDF と解答解説（全8章・計32導出）を **[worksheets/README.md](./worksheets/README.md)** にまとめています。
+- **OCTA 実装対応ガイド**：本コレクション全33事例をソフトマテリアル統合シミュレータ **OCTA**（COGNAC / SUSHI / PASTA / NAPLES / MUFFIN / KAPSEL）へ移行する際のエンジン選定・設定対応を **[OCTA_GUIDE.md](./OCTA_GUIDE.md)** にまとめています。
 
 ---
 
